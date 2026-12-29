@@ -1,6 +1,6 @@
 cask "proxydude" do
-  version "0.2.6"
-  sha256 "543d18c1d5cf13d39ee918f4c4bf7b41de1a7837812b7fad02c990a9b333c519"
+  version "0.2.7"
+  sha256 "57a204a85f01cf92151f4ac465ebd4e4e7002578b76bb977b2364e05ce7469c0"
 
   url "https://github.com/hasanalsehlawi/ProxyDude/releases/download/v#{version}/ProxyDude.dmg"
   name "ProxyDude"
